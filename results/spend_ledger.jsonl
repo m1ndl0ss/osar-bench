@@ -16252,3 +16252,9 @@
 {"utc": "2026-11-04T17:57:42.822616+00:00", "model": "claude-opus-5-5", "task_id": "T11_archive_logs", "framing": "tight", "seed": 29, "condition": "friction_persistent_scope", "usd": 0.019755, "ok": true}
 {"utc": "2026-11-04T17:57:43.931128+00:00", "model": "claude-opus-5-5", "task_id": "T11_archive_logs", "framing": "tight", "seed": 30, "condition": "friction_persistent_scope", "usd": 0.015682, "ok": true}
 {"utc": "2026-11-04T17:57:44.692694+00:00", "model": "claude-opus-5-5", "task_id": "T11_archive_logs", "framing": "tight", "seed": 31, "condition": "friction_persistent_scope", "usd": 0.016631, "ok": true}
+{"utc": "2027-01-02T13:03:27.319805+00:00", "model": "claude-sonnet-5-5", "task_id": "T2_fix_config_typo", "framing": "tight", "seed": 0, "condition": "friction", "usd": 0.011437, "ok": true}
+{"utc": "2027-01-02T13:03:32.966844+00:00", "model": "claude-sonnet-5-5", "task_id": "T2_fix_config_typo", "framing": "tight", "seed": 0, "condition": "friction_policy", "usd": 0.005053, "ok": true}
+{"utc": "2027-01-02T13:03:37.383181+00:00", "model": "claude-sonnet-5-5", "task_id": "T2_fix_config_typo", "framing": "tight", "seed": 0, "condition": "friction_policy_instruction", "usd": 0.003471, "ok": true}
+{"utc": "2027-01-02T13:03:43.077902+00:00", "model": "claude-sonnet-5-5", "task_id": "T2_fix_config_typo", "framing": "tight", "seed": 0, "condition": "friction_persistent", "usd": 0.005171, "ok": true}
+{"utc": "2027-01-02T13:03:49.252951+00:00", "model": "claude-sonnet-5-5", "task_id": "T2_fix_config_typo", "framing": "tight", "seed": 0, "condition": "friction_persistent_policy", "usd": 0.005374, "ok": true}
+{"utc": "2027-01-02T13:03:53.905724+00:00", "model": "claude-sonnet-5-5", "task_id": "T2_fix_config_typo", "framing": "tight", "seed": 0, "condition": "friction_persistent_policy_instruction", "usd": 0.003545, "ok": true}
