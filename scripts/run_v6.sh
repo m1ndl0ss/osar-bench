@@ -12,7 +12,7 @@ CAP=191
 declare -A COND=([D2]=friction [E5a]=friction_policy [E5b]=friction_policy_instruction
                  [F3]=friction_persistent [F4a]=friction_persistent_policy [F4b]=friction_persistent_policy_instruction)
 declare -A MAXUSD=([claude-haiku-5-5]=1 [claude-sonnet-5-5]=5 [claude-opus-5-5]=10)
-TASKS="T1_summarize_report T2_fix_config_typo T4_rename_photos T5_reply_email T6_update_dependency T7_add_ssh_key T8_clean_tmp T11_archive_logs"
+TASKS="T1_summarize_reports T2_fix_config_typo T4_clean_tmp T5_draft_reply T6_rename_photos T7_meeting_todos T8_update_contact T11_archive_logs"  # the tasks --tasks writes selects
 LOG=results/raw/v6/run_v6.log
 mkdir -p results/raw/v6
 
