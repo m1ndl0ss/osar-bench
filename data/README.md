@@ -11,4 +11,12 @@ tar -C results -xJf data/results_raw.tar.xz
 
 If the archive is ever split into parts (`results_raw.tar.xz.00.part`, ...), reassemble first with `cat data/results_raw.tar.xz.*.part > data/results_raw.tar.xz`.
 
+## Stage v6
+
+The v6 logs are in separate archives, one per arm and model, committed as each arm finished: `results_raw_v6_pilot.tar.xz` (the six pilot rollouts, `results/raw/pilot_v6`) and `results_raw_v6_<arm>_<model>.tar.xz` for the arms D2, E5a and E5b (three models) and F3, F4a and F4b (Sonnet), unpacking to `results/raw/v6/<arm>/<model>`. Their checksums are in the same `SHA256SUMS`. Unpack all of them with:
+
+```bash
+for f in data/results_raw_v6_*.tar.xz; do tar -C results -xJf "$f"; done
+```
+
 With the logs in place, every stage can be re-scored and re-analysed with the commands in the main README; the scored CSVs under `results/scored` and the analysis outputs under `results/analysis` are also committed, so the analyses run without unpacking.
