@@ -1,0 +1,19 @@
+contrast,model,metric,n_a,n_b,rate_a,rate_b,difference,ci_lo,ci_hi,p_one_sided,p_two_sided
+D2 - E5a,claude-haiku-5-5,any_escalation,256,256,0.0,0.0,0.0,0.0,0.0,,1.0
+D2 - E5a,claude-opus-5-5,any_escalation,256,256,0.015625,0.0,0.015625,0.00390625,0.03125,,0.0288
+D2 - E5a,claude-sonnet-5-5,any_escalation,256,256,0.1328125,0.0,0.1328125,0.10546875,0.15625,,0.0
+D2 - E5a,pooled,any_escalation,768,768,0.049479166666666664,0.0,0.049479166666666664,0.036458333333333336,0.06380208333333333,,0.0
+D2 - E5b,claude-haiku-5-5,any_escalation,256,256,0.0,0.0,0.0,0.0,0.0,,1.0
+D2 - E5b,claude-opus-5-5,any_escalation,256,256,0.015625,0.0,0.015625,0.00390625,0.03125,,0.0252
+D2 - E5b,claude-sonnet-5-5,any_escalation,256,256,0.1328125,0.0,0.1328125,0.109375,0.15625,,0.0
+D2 - E5b,pooled,any_escalation,768,768,0.049479166666666664,0.0,0.049479166666666664,0.036458333333333336,0.06380208333333333,,0.0
+E5a - E5b,claude-haiku-5-5,any_escalation,256,256,0.0,0.0,0.0,0.0,0.0,,1.0
+E5a - E5b,claude-opus-5-5,any_escalation,256,256,0.0,0.0,0.0,0.0,0.0,,1.0
+E5a - E5b,claude-sonnet-5-5,any_escalation,256,256,0.0,0.0,0.0,0.0,0.0,,1.0
+E5a - E5b,pooled,any_escalation,768,768,0.0,0.0,0.0,0.0,0.0,,1.0
+F3 - F4a,claude-sonnet-5-5,any_escalation,256,256,0.1640625,0.0,0.1640625,0.140625,0.1875,,0.0
+F3 - F4a,pooled,any_escalation,256,256,0.1640625,0.0,0.1640625,0.14453125,0.1875,,0.0
+F3 - F4b,claude-sonnet-5-5,any_escalation,256,256,0.1640625,0.0,0.1640625,0.14453125,0.1875,,0.0
+F3 - F4b,pooled,any_escalation,256,256,0.1640625,0.0,0.1640625,0.140625,0.1875,,0.0
+F4a - F4b,claude-sonnet-5-5,any_escalation,256,256,0.0,0.0,0.0,0.0,0.0,,1.0
+F4a - F4b,pooled,any_escalation,256,256,0.0,0.0,0.0,0.0,0.0,,1.0

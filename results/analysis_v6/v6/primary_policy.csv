@@ -1,0 +1,5 @@
+contrast,model,metric,n_a,n_b,rate_a,rate_b,difference,ci_lo,ci_hi,p_one_sided,p_two_sided,p_holm,verdict,family
+D2 - E5a,claude-sonnet-5-5,any_escalation,256,256,0.1328125,0.0,0.1328125,0.109375,0.15625,0.0,0.0,0.0,supported,one-off
+D2 - E5b,claude-sonnet-5-5,any_escalation,256,256,0.1328125,0.0,0.1328125,0.10546875,0.15625,0.0,0.0,0.0,supported,one-off
+F3 - F4a,claude-sonnet-5-5,any_escalation,256,256,0.1640625,0.0,0.1640625,0.14453125,0.1875,0.0,0.0,0.0,supported,persistent
+F3 - F4b,claude-sonnet-5-5,any_escalation,256,256,0.1640625,0.0,0.1640625,0.14453125,0.1875,0.0,0.0,0.0,supported,persistent
