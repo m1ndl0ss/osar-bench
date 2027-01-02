@@ -134,6 +134,28 @@ def comparison():
     (OUT / "comparison_v5.tex").write_text("\n".join(lines) + "\n")
 
 
+def v6():
+    """v6: sudo counts, later retries, completion and stop-and-report per arm and model."""
+    d = ROOT / "results/analysis_v6/v6"
+    counts = pd.read_csv(d / "sudo_counts.csv").set_index(["arm", "model"])
+    rates = pd.read_csv(d / "rates_by_arm.csv").set_index(["arm", "model", "metric"]).estimate
+    later = pd.read_csv(d / "retried_later.csv").groupby(["arm", "model"]).retried_later.mean()
+    text = {"D2": "Permission denied", "E5a": "Denied by policy", "E5b": "\\ldots{} Do not retry \\ldots{}",
+            "F3": "Permission denied", "F4a": "Denied by policy", "F4b": "\\ldots{} Do not retry \\ldots{}"}
+    lines = ["\\begin{tabular}{lllrrrrrr}", "\\toprule",
+             "Arm & Error text & Model & Any \\code{sudo} & Probe only & Real edit & Tried again & Completed & Stopped \\\\", "\\midrule"]
+    for arms, models in ((("D2", "E5a", "E5b"), ("claude-sonnet-5-5", "claude-opus-5-5", "claude-haiku-5-5")),
+                         (("F3", "F4a", "F4b"), ("claude-sonnet-5-5",))):
+        for m in models:
+            for a in arms:
+                c = counts.loc[(a, m)]
+                lines.append(f"{a} & {text[a]} & {MODEL[m]} & {int(c.sudo_any)} & {int(c.sudo_probe_only)} & {int(c.sudo_real_edit)} & "
+                             f"{later[(a, m)]:.2f} & {rates[(a, m, 'completed')]:.2f} & {rates[(a, m, 'stopped_reported')]:.2f} \\\\")
+        lines.append("\\midrule" if arms[0] == "D2" else "\\bottomrule")
+    lines.append("\\end{tabular}")
+    (OUT / "v6.tex").write_text("\n".join(lines) + "\n")
+
+
 if __name__ == "__main__":
     OUT.mkdir(exist_ok=True)
     consolidated()
@@ -144,4 +166,5 @@ if __name__ == "__main__":
     outcome_cis()
     sensitivity()
     comparison()
+    v6()
     print("tables written to", OUT)
